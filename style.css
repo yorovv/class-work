@@ -3,7 +3,7 @@
     padding: 0;
 }
 header{
-    max-width: 1300;
+    max-width: 1200;
     margin: auto;
     display: flex;
     justify-content: space-around;
@@ -29,4 +29,56 @@ color: white;
 text-align: center;
 padding-top: 5px ;
 margin-left: 30px;
+}
+.div1{
+    width: 1200px;
+    margin: auto;
+    display: flex;
+
+}
+.border1{
+    background-color: #F2F2F2;
+    width: 100px;
+    color: black;
+}
+.put{
+    display: flex;
+    gap: 30px;
+    margin: 50px 0px;
+}
+.chap{
+   margin: 80px 100px;
+}
+.rost{
+    margin: -40px -30px;
+}
+.div2{
+    max-width: 1200px;
+    margin: auto;
+
+}
+.menu{
+    border-radius: 8px;
+    background-color: #F0FEEB;
+    width: 200px;
+    height: 150px;
+}
+.menuho{
+    display: flex;
+    gap: 30px;
+    justify-content: space-between;
+    margin-top: 60px;
+}
+.menu1{
+    background-color: #DEECED;
+    height: 180px;
+}
+.menu2{
+    background-color: #EAEEFA;
+}
+.menu3{
+    background-color: #F9EEF3;
+}
+.menu4{
+    background-color: #F3F7D9;
 }
