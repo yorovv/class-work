@@ -140,3 +140,92 @@ justify-content: center;
 margin: 120px 530px;
 align-items: center;
 }
+.oxir{
+    max-width: 1200px;
+    margin: auto;
+    margin: 300px 100px;
+}
+.p{
+    margin-top: 30px;
+    color: grey;
+}
+.img{
+   margin: 30px 0px;
+}
+.bayn{
+    line-height: 2;
+}
+.bayn2{
+    line-height: 2;
+}
+.poyon{
+    display: flex;
+    justify-content: space-around;
+}
+.rost3{
+  line-height: 2;  
+}
+.br{
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 200px;
+    height: 30px;
+}
+.br1{
+    border-left: 1px solid;
+    border-radius: 5px;
+    background-color: #8BAC3E;
+    width: 60px;
+    height: 30px;
+    margin: 0px -4px;
+}
+.tel{
+    display: none;
+}
+@media (max-width:550px){
+    .header{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+    }
+    .pr{
+        display: none;
+
+    }
+    .p1{
+        display: none;
+    }
+    .div1{
+        width: 100%;
+      flex-wrap: wrap-reverse;
+      padding: -50px;
+    
+    }
+    .rost{
+        width: 100%;
+        padding: -20px;
+    }
+    .knopkaho{
+        display: none;
+    }
+    .menus{
+        flex-direction: column;
+        width: 100%;
+        padding: 0px 100px;
+    }
+    .menus1{
+        display: none;
+    }
+    .tel{
+        display: block;
+        width: 100%;
+        padding: -25px;
+    }
+    .oxir{
+        display: none;
+        
+    }
+    .px{
+        display: none;
+    }
+}
