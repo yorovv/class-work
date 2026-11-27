@@ -211,15 +211,17 @@ align-items: center;
     .menus{
         flex-direction: column;
         width: 100%;
-        padding: 0px 100px;
+        padding: 0px 70px;
     }
     .menus1{
         display: none;
     }
     .tel{
         display: block;
-        width: 100%;
-        padding: -25px;
+        max-width: 100%;
+        padding: 10px;
+        margin: 0px -20px;
+        
     }
     .oxir{
         display: none;
@@ -227,5 +229,18 @@ align-items: center;
     }
     .px{
         display: none;
+    }
+    .border2{
+        display: none;
+    }
+    .menu1, .menu2, .menu3{
+        display: none;
+    }
+    .ims{
+        max-width: 100%;
+
+    }
+    .menuho{
+        max-width: 100%;
     }
 }
